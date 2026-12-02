@@ -1,0 +1,8 @@
+version: 3.2.1
+files:
+  - url: Natively-Setup-3.2.1.exe
+    sha512: 3DGGb0YvXJGQjqmeABkq6hVcLdWDcKOFQR75+f/9a6Y3hzXoCe3cEOjbsOOvXWO7cDB1ZthalQxl21ZRml09Sg==
+    size: 812222775
+path: Natively-Setup-3.2.1.exe
+sha512: 3DGGb0YvXJGQjqmeABkq6hVcLdWDcKOFQR75+f/9a6Y3hzXoCe3cEOjbsOOvXWO7cDB1ZthalQxl21ZRml09Sg==
+releaseDate: '2026-12-01T10:28:41.617Z'
